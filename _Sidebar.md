@@ -1,80 +1,76 @@
 # 🧭 Índice de la Wiki
 
-## 🧠 Introducción
+## 📖 Introducción
 - [🏠 Inicio](Home)
-- [🧩 Filosofía de Aprendizaje](Filosofia-de-Aprendizaje)
-- [📚 Sobre esta Wiki](Que-es-esta-Wiki)
+- [🧠 Filosofía de Aprendizaje](Filosofia)
+- [📚 Sobre esta Wiki](Acerca-de)
 
 ---
 
-## 🔰 Fundamentos
-- [💻 Fundamentos de Informática](Fundamentos-Informatica)
-- [🌐 Redes y Protocolos](Redes-y-Protocolos)
-- [🪟 Sistemas Operativos](Sistemas-Operativos)
-- [📁 Modelos y Arquitecturas](Modelos-Arquitecturas)
+## 🔐 Autenticación y Autorización
+- [1 - Authentication](1-authentication)
+
+## 🛡️ Defensa (Blue Team)
+- [2 - Blue Team](2-blue-team)
+- [4 - CIS Benchmark](4-cis-benchmark)
+- [16 - Mis Manuales](16-mis-manuales)
+
+## 🧾 Certificaciones
+- [3 - Certifications](3-certifications)
+
+## ☁️ Cloud
+- [5 - Cloud](5-cloud)
+
+## 💻 Código y Desarrollo
+- [6 - Code](6-code)
+
+## 🔐 Criptografía
+- [7 - Cripto](7-cripto)
+
+## 🔍 Ciberseguridad General
+- [8 - Cybersecurity General](8-cybersecurity-general)
+
+## 🧮 Datos y Bases de Datos
+- [9 - Data](9-data)
+- [10 - DataBases](10-databases)
+
+## 📧 Email y Phishing
+- [11 - Email](11-email)
+- [20 - Phishing](20-phishing)
+
+## 🎯 Gestión Estratégica
+- [12 - For CISO](12-for-CISO)
+- [24 - Legales](24-legales)
+- [25 - Inteligencia](25-inteligencia)
+
+## 🤖 Inteligencia Artificial
+- [13 - IA](13-IA)
+
+## 🎙️ Entrevistas
+- [14 - Interviews](14-interviews)
+
+## 📡 Internet de las Cosas
+- [15 - IoT](15-IoT)
+
+## 🌐 Redes y Protocolos
+- [17 - Network](17-network)
+
+## 🖥️ Sistemas Operativos
+- [18 - OS](18-OS)
+
+## 🕵️ Inteligencia Abierta
+- [19 - OSINT](19-OSINT)
+
+## 🗡️ Seguridad Ofensiva (Red Team)
+- [21 - Red Team](21-red-team)
+
+## 🧭 Roadmaps y Aprendizaje
+- [22 - Roadmaps](22-roadmaps)
+
+## 🧰 Herramientas
+- [23 - Tools](23-tools)
 
 ---
 
-## 🛡️ Blue Team (Defensa)
-- [🔐 Gestión de Identidades (IAM)](IAM)
-- [🧾 Análisis de Logs y Monitoreo](Logs-y-Monitoring)
-- [🛠️ Hardening de Sistemas](Hardening)
-- [🚨 Respuesta ante Incidentes](Respuesta-a-Incidentes)
-- [🔒 Políticas y Compliance](Politicas-y-Gobierno)
-
----
-
-## 🗡️ Red Team (Ofensiva)
-- [🕵️‍♂️ Reconocimiento y Enumeración](Reconocimiento)
-- [🎯 Explotación de Vulnerabilidades](Explotacion)
-- [🧬 Post-Explotación](Post-Explotacion)
-- [🌀 Evasión y Persistencia](Evasion)
-- [🧪 Ingeniería Social](Ingenieria-Social)
-
----
-
-## 🧰 Herramientas y Utilidades
-- [📡 Flipper Zero](Flipper-Zero)
-- [🔎 Wireshark](Wireshark)
-- [🧨 Metasploit](Metasploit)
-- [🌐 Burp Suite](Burp-Suite)
-- [👥 NetIQ e IDM](NetIQ)
-- [🐍 Scripts en Python](Python)
-- [⚙️ Automatización y Scripting](Automatizacion)
-
----
-
-## 🔐 Criptografía y Privacidad
-- [📑 Fundamentos Criptográficos](Criptografia)
-- [🔏 Cifrado, Hashing y Firmas](Cifrado-y-Hashing)
-- [🧰 PGP, GPG y Aplicaciones](PGP-GPG)
-
----
-
-## 🧑‍💻 Desarrollo y Backend
-- [🐍 Python para Seguridad](Python-Cyber)
-- [🛠️ Proyectos y Snippets](Proyectos)
-- [🧪 APIs y Seguridad Web](APIs-y-Web-Security)
-
----
-
-## ☁️ Infraestructura y Virtualización
-- [🖥️ Proxmox VE](Proxmox)
-- [🐳 Docker y Contenedores](Docker)
-- [🧪 Laboratorios Caseros](Labs)
-
----
-
-## 📚 Aprendizaje Continuo
-- [📜 Papers y Whitepapers](Papers)
-- [🏆 CTFs y Plataformas](CTFs)
-- [🧠 Cursos y Certificaciones](Certificaciones)
-- [📖 Libros, Blogs y Podcasts](Recursos)
-
----
-
-## 🗂️ Extra
-- [📘 Glosario Técnico](Glosario)
-- [📝 Notas Rápidas](Notas-Rapidas)
-- [❓ Preguntas Frecuentes](FAQ)
-- [📨 Contacto](Contacto)
+## ⚙️ En construcción
+- [0 - A Organizar](0-a-organizar)
